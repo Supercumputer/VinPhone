@@ -1,0 +1,1 @@
+export { default as RolePermission } from './RolePermission';

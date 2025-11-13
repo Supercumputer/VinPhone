@@ -1,0 +1,11 @@
+{
+    "auth": {
+        "login": "Đăng nhập",
+        "register": "Đăng ký",
+        "logout": "Đăng xuất",
+        "dontHaveAnAccount": "Chưa có tài khoản?",
+        "cretaeAccount": "Tạo tài khoản",
+        "forgotPassword": "Quên mật khẩu?",
+        "memorize": "Ghi nhớ"
+    }
+}

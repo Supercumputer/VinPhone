@@ -1,0 +1,11 @@
+{
+    "auth": {
+        "login": "Login",
+        "register": "Register",
+        "logout": "Logout",
+        "dontHaveAnAccount": "Don't have an account?",
+        "cretaeAccount": "Create account",
+        "forgotPassword": "Forgot password?",
+        "memorize": "Memorize"
+    }
+}

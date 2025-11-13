@@ -1,0 +1,16 @@
+export { default as Header } from './Header';
+export { default as Footer } from './Footer';
+export { default as GroupHotSale } from './GroupHotSale';
+export { default as GroupProductNew } from './GroupProductNew';
+export { default as GroupProductSale } from './GroupProductSale';
+export { default as GroupBestSale30Day } from './GroupBestSale30Day';
+export { default as ProductSwiper } from './ProductSwiper';
+export { default as ProductItem } from './ProductItem';
+export { default as SlideDetail } from './SlideDetail';
+export { default as ProductBuy } from './ProductBuy';
+export { default as ProductParameters } from './ProductParameters';
+export { default as ForbiddenPage } from './ForbiddenPage';
+export { default as SearchItem } from './SearchItem';
+export { default as HistoryItem } from './HistoryItem';
+export { default as BtnQuantity } from './BtnQuantity';
+export { default as FallingEffect } from './FallingEffect';

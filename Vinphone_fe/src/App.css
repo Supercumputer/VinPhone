@@ -1,0 +1,401 @@
+li:hover>ul.menu {
+    display: block;
+}
+
+.read-the-docs {
+    color: #888;
+}
+
+*/
+/* .slider-arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 10;
+}
+
+.slick-prev {
+  left: 0;
+}
+
+.slick-next {
+  right: 0;
+} */
+
+input:focus {
+    outline: none;
+    /* Xóa outline */
+    border: none;
+    /* Xóa border */
+}
+
+/* ul {
+  margin-bottom: 0 !important;
+}
+
+p{
+  margin-bottom: 0 !important;
+} */
+
+/* Toàn bộ trang */
+
+/* Scrollbar chung cho Webkit (Chrome, Edge, Safari) */
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+/* Màu sắc và bo góc của thanh cuộn */
+::-webkit-scrollbar-thumb {
+    background-color: rgba(0, 0, 0, 0.15);
+    border-radius: 4px;
+}
+
+/* Track scrollbar (phần nền) */
+::-webkit-scrollbar-track {
+    background-color: transparent;
+}
+
+/* Container chính cho header của vai trò */
+.role-header {
+    display: flex;
+    /* Căn giữa theo chiều dọc */
+    align-items: center;
+
+    /* Đẩy tên và nút sang hai bên */
+    justify-content: center;
+
+    /* padding: 0 8px; */
+}
+
+/* Tên vai trò */
+.role-name {
+    flex: 1;
+    /* Chiếm toàn bộ không gian còn lại */
+
+    text-align: center;
+    /* Căn trái tên vai trò */
+
+}
+
+/* Div chứa hai nút (Sửa/Xóa) */
+.vertical-action-icons {
+    display: flex;
+    /* Xếp các nút theo chiều dọc */
+    flex-direction: column;
+    /* Căn giữa theo chiều ngang */
+    justify-content: center;
+    /* Khoảng cách giữa các nút */
+    gap: 4px;
+    /* Khoảng cách với tên vai trò */
+    margin-left: 8px;
+}
+
+/* Style cho các icon */
+.action-icon {
+    cursor: pointer;
+    font-size: 16px;
+    transition: color 0.3s ease;
+}
+
+.action-icon.delete-icon {
+    color: #ff4d4f;
+}
+
+.action-icon.delete-icon:hover {
+    color: #ff7875;
+}
+
+.action-icon:hover {
+    color: #1890ff;
+}
+
+/* Cho hàng permission */
+.permission-row {
+    display: flex;
+    /* Căn giữa theo chiều dọc */
+}
+
+/* Tên permission */
+.permission-name {
+    /* Chiếm toàn bộ không gian còn lại */
+    flex: 0.9;
+}
+
+/* Cho cả permission và role */
+.action-icons {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    /* Khoảng cách giữa các nút */
+}
+
+.action-icon {
+    cursor: pointer;
+    font-size: 16px;
+    transition: color 0.3s ease;
+}
+
+.action-icon.delete-icon {
+    color: #ff4d4f;
+}
+
+.action-icon.delete-icon:hover {
+    color: #000000;
+}
+
+.action-icon.edit-icon {
+    color: #1890ff;
+}
+
+.action-icon.edit-icon:hover {
+    color: #637000;
+}
+
+/* Cho permission */
+.permission-row {
+    position: relative;
+    
+    /* Tạo khoảng trống cho nút */
+    min-height: 32px;
+    display: flex;
+    align-items: center;
+}
+
+.permission-row .vertical-action-icons {
+    position: absolute;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.3s ease;
+    display: flex;
+    gap: 8px;
+}
+
+.permission-row:hover .vertical-action-icons {
+    opacity: 1;
+    visibility: visible;
+}
+
+/* Cho role header */
+.role-header {
+    position: relative;
+    padding-right: 40px;
+    /* Tạo khoảng trống cho nút */
+}
+
+.role-header .vertical-action-icons {
+    position: absolute;
+    right: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.role-header:hover .vertical-action-icons {
+    opacity: 1;
+    visibility: visible;
+}
+
+/* Đảm bảo nút không bị mất khi hover */
+.vertical-action-icons:hover {
+    opacity: 1 !important;
+    visibility: visible !important;
+}
+
+.line-clamp-2 {
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.replaceHover:hover {
+    border: 1px solid red !important;
+    color: black !important;
+}
+
+.replaceHoverDisable:hover {
+    opacity: 0.5;
+    color: rgb(169, 169, 169) !important;
+    border: #ccc !important;
+    border: 1px solid #ccc !important;
+}
+
+
+/* ADDRESS */
+.address-list-container {
+    padding: 20px;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 24px;
+}
+
+.address-items {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.address-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 16px;
+    border: 1px solid #e8e8e8;
+    border-radius: 8px;
+    background: white;
+    transition: box-shadow 0.2s;
+}
+
+.address-item:hover {
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.address-item.default {
+    border-left: 4px solid #1890ff;
+}
+
+.address-info {
+    flex: 1;
+    margin-right: 16px;
+}
+
+.receiver {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 8px;
+}
+
+.receiver_name {
+    font-weight: 500;
+}
+
+.receiver_phone {
+    color: #666;
+}
+
+.default-badge {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    color: #1890ff;
+    background: #e6f7ff;
+    padding: 2px 8px;
+    border-radius: 4px;
+    font-size: 12px;
+}
+
+.full-address {
+    margin: 0;
+    color: #444;
+    line-height: 1.5;
+}
+
+.actions {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 8px;
+}
+
+.action-buttons {
+    display: flex;
+    justify-content: flex-end;
+    gap: 4px;
+}
+
+.set-default-btn {
+    white-space: nowrap;
+    padding: 0 12px;
+}
+
+/* Ẩn nút xóa khi là mặc định */
+.address-item.default .delete-btn {
+    display: none;
+}
+
+.empty-address {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 20px;
+    text-align: center;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.flip-container {
+    perspective: 1000px;
+  }
+  
+  .flip-card {
+    width: 40px;
+    height: 50px;
+    position: relative;
+    transform-style: preserve-3d;
+    transition: transform 0.6s;
+  }
+  
+  .flip-card.flip {
+    transform: rotateX(-180deg);
+  }
+  
+  .flip-front,
+  .flip-back {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    backface-visibility: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #1a1a1a; /* Màu đen */
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+  }
+  
+  .flip-front {
+    z-index: 2;
+    transform: rotateX(0deg);
+  }
+  
+  .flip-back {
+    transform: rotateX(180deg);
+  }
+
+  @keyframes zoomInOut {
+    0% {
+      transform: scale(1); /* Bắt đầu từ kích thước ban đầu */
+    }
+    50% {
+      transform: scale(1.2); /* Phóng to 20% */
+    }
+    100% {
+      transform: scale(1); /* Quay lại kích thước ban đầu */
+    }
+  }
+  
+  .animate-zoom {
+    animation: zoomInOut 2s ease-in-out infinite; /* Lặp vô hạn */
+  }

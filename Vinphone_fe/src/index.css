@@ -1,0 +1,36 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply font-sans;
+  }
+}
+
+/* Đảm bảo Jodit Editor không có border và padding */
+.jodit-container:not(.jodit_inline) {
+  border: none !important;
+  padding: 0 !important;
+}
+
+.jodit-container .jodit-wysiwyg {
+  padding: 0 !important;
+}
+
+/* Style cho nội dung */
+.readonly-jodit-content {
+  line-height: 1.6;
+  font-size: 16px;
+}
+
+.readonly-jodit-content img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Transition mượt mà */
+.jodit-container .jodit-wysiwyg {
+  transition: all 0.3s ease;
+}
